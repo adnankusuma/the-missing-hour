@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Missing Hour — a Bellwick mystery</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="ui-layer">
+    <div id="objective-pill"><span id="objective-text">Talk to Master Tobin</span></div>
+    <div id="top-buttons">
+      <button id="hint-btn" title="Hint (H)">?</button>
+      <button id="mute-btn" title="Mute / unmute">♪</button>
+    </div>
+    <div id="hotspot-chip" hidden></div>
+    <div id="dialogue-box" hidden>
+      <canvas id="portrait" width="72" height="72"></canvas>
+      <div id="dialogue-content">
+        <div id="speaker-plate">Wren</div>
+        <div id="dialogue-text"></div>
+        <div id="dialogue-hint">click ▸</div>
+      </div>
+    </div>
+    <div id="inventory-bar">
+      <div id="inventory-label">Satchel</div>
+      <div id="inventory-slots"></div>
+      <div id="selected-label"></div>
+    </div>
+    <div id="hint-panel" hidden>
+      <h3>Objective</h3>
+      <p id="hint-text"></p>
+      <button id="hint-close">Close</button>
+    </div>
+    <div id="title-screen">
+      <div id="title-card">
+        <div class="title-kicker">BELLWICK · ONE MINUTE TO NOON</div>
+        <h1>The Missing Hour</h1>
+        <p class="subtitle">The tower clock stopped at 11:59.<br>The noon bell never rang. Find the missing hour.</p>
+        <button id="begin-btn">Begin</button>
+        <p class="controls">Click to walk · Click things to use them · Click an item, then a thing</p>
+      </div>
+    </div>
+    <div id="ending-card" hidden>
+      <h2>Noon at last. Bellwick breathes again.</h2>
+      <p>The pendulum swings. The bell sings over the market,<br>and the missing hour is found.</p>
+      <p class="credits">The Missing Hour — a tiny point-and-click mystery<br>Story, art &amp; code: painted live in canvas · Bellwick, 11:59 → 12:00</p>
+      <button id="play-again-btn">Play again</button>
+    </div>
+    <div id="fade"></div>
+  </div>
+</div>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
